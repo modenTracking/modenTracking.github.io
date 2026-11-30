@@ -1,0 +1,1 @@
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"SAMPLE_GPX",{enumerable:!0,get:function(){return n}}),Object.defineProperty(e,"SAMPLE_PHOTOS",{enumerable:!0,get:function(){return o}});const t=(0,r(d[0]).getSampleCourse)("namsan-loop"),n=t.gpxText,o=t.photos},1291,[1183]);
